@@ -1,5 +1,5 @@
 // Change this to your deployed backend URL
-const API = window.API_BASE || "http://localhost:3000";
+const API = "";
 
 let cursorStack = []; // stack of cursors, cursorStack[i] = cursor to reach page i+1
 let currentCursor = null;
