@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Browser</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="index.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>🛍️ Product Browser</h1>
+  <select id="catFilter"><option value="">All Categories</option></select>
+  <select id="limitSel">
+    <option value="20">20 / page</option>
+    <option value="50">50 / page</option>
+    <option value="100">100 / page</option>
+  </select>
+  <span class="badge" id="totalBadge">—</span>
+</header>
+
+<main>
+  <div class="controls">
+    <span class="status" id="statusText">Loading…</span>
+    <div style="display:flex;gap:8px;">
+      <button class="secondary" id="prevBtn" disabled>← Prev</button>
+      <button id="nextBtn" disabled>Next →</button>
+    </div>
+  </div>
+  <div class="grid" id="grid">
+    <div class="loading-row">Loading products…</div>
+  </div>
+  <div class="controls" style="margin-top:16px;">
+    <span></span>
+    <div style="display:flex;gap:8px;">
+      <button class="secondary" id="prevBtn2" disabled>← Prev</button>
+      <button id="nextBtn2" disabled>Next →</button>
+    </div>
+  </div>
+</main>
+</body>
+</html>
